@@ -14,6 +14,7 @@ Official release notes, compatibility status, shortcuts, and downloads for **LDB
 | Latest builds (macOS & Windows) | [ldbypass.com/download](https://ldbypass.com/download) |
 | Demo video | [Watch on YouTube](https://youtu.be/EihXzG7CFAY) |
 | Main overview repository | [privateai0/ldbypass](https://github.com/privateai0/ldbypass) |
+| SourceForge compatibility kit | [sourceforge.net/projects/lockdown-browser-bypass](https://sourceforge.net/projects/lockdown-browser-bypass/) |
 | 30% reseller program (USDT/USDC) | [ldbypass.com/partners](https://ldbypass.com/partners) |
 | Discord community | [ldbypass.com/discord](https://ldbypass.com/discord) |
 
