@@ -1,123 +1,128 @@
-# LDBypass
+# LDBypass Releases
 
-**Invisible AI overlay for macOS proctored exams**
+Official release notes, compatibility status, shortcuts, and downloads for **LDBypass** on **macOS (Apple Silicon & Intel)** and **Windows 10/11**. Tested with **Respondus LockDown Browser 2.1.6.2** (verified December 16, 2026).
 
-[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?logo=discord&logoColor=white)](https://discord.gg/saMaxDk5)
+[![Website](https://img.shields.io/badge/Website-ldbypass.com-3fb950?style=flat-square)](https://ldbypass.com)
+[![macOS 3.0.4](https://img.shields.io/badge/macOS-3.0.4%20Universal%20Notarized-111827?style=flat-square)](https://ldbypass.com/download)
+[![Windows 3.0.12](https://img.shields.io/badge/Windows-3.0.12%20x64-111827?style=flat-square)](https://ldbypass.com/download/windows)
+[![Free Trial](https://img.shields.io/badge/Free%20Trial-24%20Hours-3fb950?style=flat-square)](https://ldbypass.com/download)
+[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=flat-square)](https://ldbypass.com/discord)
 
-LDBypass renders ChatGPT and Claude in a private overlay window on macOS. The overlay is invisible to screen capture, screen recordings, screen sharing, and window enumeration — operating at the macOS window server level below all proctoring software. Compatible with LockDown Browser, Proctorio, ProctorU, Honorlock, ExamSoft, Safe Exam Browser, and Respondus Monitor.
-
-🌐 **[ldbypass.com](https://ldbypass.com)** · 💬 **[Discord](https://discord.gg/saMaxDk5)** · 📦 **[Download Latest](https://github.com/privateai0/ldbypass-releases/releases/latest)**
+| Link | Destination |
+|---|---|
+| Official website | [ldbypass.com](https://ldbypass.com) |
+| Latest builds (macOS & Windows) | [ldbypass.com/download](https://ldbypass.com/download) |
+| Demo video | [Watch on YouTube](https://youtu.be/EihXzG7CFAY) |
+| Main overview repository | [privateai0/ldbypass](https://github.com/privateai0/ldbypass) |
+| 30% reseller program (USDT/USDC) | [ldbypass.com/partners](https://ldbypass.com/partners) |
+| Discord community | [ldbypass.com/discord](https://ldbypass.com/discord) |
 
 ---
 
-## Quick Start
+## Current builds (December 16, 2026)
 
-1. **Download** — grab LDBypass-universal.zip from [Releases](https://github.com/privateai0/ldbypass-releases/releases/latest)
-2. **Unzip & open** — double-click the .zip, then open LDBypass.app
-3. **Allow in System Settings** — macOS blocks unsigned apps by default. Go to **System Settings → Privacy & Security → Open Anyway**
-4. **Press ⌃⌘L** — the invisible AI overlay appears. That is it.
+Always download the latest signed installer from [ldbypass.com/download](https://ldbypass.com/download) rather than legacy GitHub Release archives.
 
-> **Free 1-hour trial** — no credit card required. Create an account inside the app.
+| Platform | Version | Architecture & OS | Distribution | Download |
+|---|---|---|---|---|
+| **macOS** | `3.0.4` | Universal (`arm64` + `x86_64`), macOS 14+ | Apple Developer ID signed, notarized, and stapled (`LockDown Browser Helper.app`) | [Download macOS](https://ldbypass.com/download) |
+| **Windows** | `3.0.12` | Windows 10 21H2+ / Windows 11 (x64) | Single `.exe` per-user installer (`Nexus-Setup-3.0.12.exe`), no VM or BIOS changes | [Download Windows](https://ldbypass.com/download/windows) |
 
-## Features
+Every new device receives a **24-hour free trial** with **no credit card required** upon 1-click browser sign-in (email or Discord). One account works across both macOS and Windows.
 
-- **Invisible overlay** — excluded from CGWindowList, screen capture APIs, and all screen recording
-- **AI providers** — ChatGPT, Claude, or local AI via Ollama
-- **Keyboard-driven** — toggle with ⌃⌘L, quit with ⌃⌘Q, switch AI with ⌃⌘ 1/2/3
-- **Adjustable transparency** — ⌃⌘↑ more opaque, ⌃⌘↓ more transparent
-- **Session persistence** — conversations survive app restarts
-- **In-app auth** — sign up with email or Discord directly in the app
-- **In-app purchases** — buy time without leaving the app
-- **Universal binary** — native on Apple Silicon (M1–M4) and Intel
+---
 
-## Compatibility
+## Quick start
 
-| Proctoring Software | Status | Notes |
+### macOS (`3.0.4` Universal)
+1. Download `LDBypass-3.0.4-macos.zip` from [ldbypass.com/download](https://ldbypass.com/download) and unzip it.
+2. Drag **LockDown Browser Helper.app** into `/Applications` and launch it (signed and notarized by Apple Developer ID).
+3. Complete 1-click sign-in in your browser to activate your **24-hour free trial**.
+4. Press **`⌃⌘L`** (Control + Command + L) to toggle the ChatGPT / Claude overlay anytime.
+
+### Windows (`3.0.12` x64)
+1. Download and run `Nexus-Setup-3.0.12.exe` from [ldbypass.com/download/windows](https://ldbypass.com/download/windows).
+2. Complete browser sign-in when the activation window opens to start your **24-hour free trial**.
+3. Press **`Ctrl+Alt+L`** or **`Ctrl+Shift+B`** (or click the system tray icon) to toggle the overlay.
+
+---
+
+## Keyboard shortcuts
+
+| Action | macOS (`3.0.4`) | Windows (`3.0.12`) |
 |---|---|---|
-| Respondus LockDown Browser | ✅ Undetectable | Window excluded from enumeration |
-| Proctorio | ✅ Undetectable | Invisible to Chrome extension APIs |
-| ProctorU / Meazure Learning | ✅ Undetectable | Not visible in screen share |
-| Honorlock | ✅ Undetectable | Excluded from screen capture |
-| ExamSoft / Examplify | ✅ Undetectable | Below application-level monitoring |
-| Safe Exam Browser (SEB) | ✅ Undetectable | Independent of SEB kiosk mode |
-| Respondus Monitor | ✅ Undetectable | Not captured by webcam recording |
+| Show / hide overlay | `⌃⌘L` | `Ctrl+Alt+L` or `Ctrl+Shift+B` |
+| Release focus / hide | `Esc` or `⌃⌘L` | `Esc` |
+| Quit app | `⌃⌘Q` | `Ctrl+Alt+Q` or system tray |
 
-> Compatibility verified April 2026. [Full compatibility guide →](https://ldbypass.com/guides/ai-overlay-lockdown-browser)
+---
 
-## System Requirements
+## Compatibility (verified December 16, 2026)
 
-| Requirement | Minimum |
-|---|---|
-| macOS | 12 Monterey or later |
-| Processor | Apple Silicon (M1/M2/M3/M4) or Intel |
-| RAM | ~100 MB |
-| Disk | ~5 MB |
-| Network | Required for AI providers and license validation |
+| Platform / Proctoring | Status | Notes |
+|---|---|---|
+| Respondus LockDown Browser `2.1.6.2` | Verified | macOS 14–27 (Apple Silicon & Intel) and Windows 10/11 |
+| Respondus Monitor | Verified | Overlay excluded from screen capture |
+| Safe Exam Browser (SEB) | Supported | Native desktop overlay independent of kiosk window |
+| SMOWL | Supported | Dedicated guide at [ldbypass.com/smowl](https://ldbypass.com/smowl) |
+| Proctorio / Honorlock / ProctorU / Examplify | Supported | Excluded from browser & screen-capture APIs |
 
-## Keyboard Shortcuts
-
-| Shortcut | Action |
-|---|---|
-| ⌃⌘L | Show / hide overlay |
-| ⌃⌘Q | Quit LDBypass |
-| ⌃⌘1 | Switch to ChatGPT |
-| ⌃⌘2 | Switch to Claude |
-| ⌃⌘3 | Switch to local AI (Ollama) |
-| ⌃⌘↑ | Increase opacity |
-| ⌃⌘↓ | Decrease opacity |
-| Esc | Release keyboard back to exam |
+---
 
 ## Pricing
 
-| Plan | Price | Duration |
-|---|---|---|
-| Day Pass | \ | 24 hours |
-| Week Pass | \9 | 7 days |
-| Month Pass | \9 | 30 days |
+One-time passes with **zero recurring subscriptions**. Discreet checkout is processed under **Quill Access**.
 
-All plans include a **free 1-hour trial** on signup. No credit card required. Time is wall-clock from activation.
+| Pass | Duration | Price | Notes |
+|---|---|---|---|
+| **Free Trial** | 24 hours | **$0** | Included on first device activation, no card required |
+| **1-Day Pass** | 24 hours | **$12** | Single exam |
+| **7-Day Pass** | 168 hours | **$29** | Finals week (most popular) |
+| **30-Day Pass** | 720 hours | **$49** | Normally $89 ($40 off applied automatically at checkout) |
+| **Lifetime** | Unlimited | **$199** | One-time payment, macOS + Windows |
 
-[Get started →](https://ldbypass.com/download)
+Manage your time balance or upgrade at [ldbypass.com/dashboard](https://ldbypass.com/dashboard).
+
+---
+
+## 30% reseller program
+
+Earn **30% recurring commission for 12 months** on every purchase and renewal from people who sign up through your link at [ldbypass.com/partners](https://ldbypass.com/partners).
+
+- Buyers who use your link receive **10% off automatically (`FRIEND10`)**.
+- Payouts go out on the **5th of every month** in **USDT or USDC** (`TRC-20`, `Solana`, `Base`, `Polygon`, or `ERC-20`) once your approved balance reaches **$25** (14-day refund hold).
+- Payout per sale after `FRIEND10`: **$3.24** (1-Day), **$7.83** (7-Day), **$13.23** (30-Day), **$53.73** (Lifetime).
+
+---
 
 ## FAQ
 
 <details>
-<summary><strong>How does the overlay stay invisible?</strong></summary>
-LDBypass operates at the macOS window server level. The overlay window is configured with private system APIs that exclude it from CGWindowList enumeration, screen capture, and screen recording. Proctoring software running at the application level cannot detect it.
+<summary><strong>Does macOS still show an "unidentified developer" warning?</strong></summary>
+No. Starting with the 3.x universal releases, macOS builds are signed with an Apple Developer ID certificate, notarized by Apple, and stapled.
 </details>
 
 <details>
-<summary><strong>Do I need a ChatGPT or Claude account?</strong></summary>
-Yes. Log into your AI provider in a regular browser first. LDBypass uses your existing session cookies — no separate AI login needed.
+<summary><strong>Do I need a virtual machine (Parallels, VMware, VirtualBox)?</strong></summary>
+No. LDBypass runs natively on macOS and Windows without virtual machines, BIOS edits, or secondary hardware.
 </details>
 
 <details>
-<summary><strong>What happens if my time runs out during an exam?</strong></summary>
-The app provides warnings before expiry and includes a 30-second grace period. You can purchase more time directly in the app without interrupting your session.
-</details>
-
-<details>
-<summary><strong>Does it work on Intel Macs?</strong></summary>
-Yes. LDBypass is a universal binary with native support for both Apple Silicon (M1/M2/M3/M4) and Intel processors running macOS 12+.
-</details>
-
-<details>
-<summary><strong>Can proctoring software detect LDBypass?</strong></summary>
-No. Proctoring software like LockDown Browser, Proctorio, and ProctorU operates at the application or browser level. LDBypass operates at the macOS system level, below what these applications can monitor. The overlay does not appear in any screen capture API, window list, or recording.
+<summary><strong>Does one account work on both Mac and Windows?</strong></summary>
+Yes. Your time balance is tied to your account and works across macOS `3.0.4` and Windows `3.0.12`.
 </details>
 
 <details>
 <summary><strong>How do I get support?</strong></summary>
-Join our <a href="https://discord.gg/saMaxDk5">Discord server</a> for real-time help, or open an issue on this repository.
+Join Discord at <a href="https://ldbypass.com/discord">ldbypass.com/discord</a>, email <code>support@ldbypass.com</code>, or open an issue on this repository.
 </details>
 
-## Support
+---
 
-- 💬 **Discord** — [discord.gg/saMaxDk5](https://discord.gg/saMaxDk5) — fastest support
-- 🌐 **Website** — [ldbypass.com](https://ldbypass.com)
-- 🐛 **Bug reports** — [GitHub Issues](https://github.com/privateai0/ldbypass-releases/issues)
-- 💡 **Feature requests** — [GitHub Discussions](https://github.com/privateai0/ldbypass-releases/discussions)
+## GitHub topics
+
+[`#ldbypass`](https://github.com/topics/ldbypass) · [`#respondus-lockdown-browser-bypass`](https://github.com/topics/respondus-lockdown-browser-bypass) · [`#bypass-lockdown-browser`](https://github.com/topics/bypass-lockdown-browser) · [`#bypass-respondus-lockdown-browser`](https://github.com/topics/bypass-respondus-lockdown-browser) · [`#lockdown-browser-mac`](https://github.com/topics/lockdown-browser-mac) · [`#lockdown-browser-windows`](https://github.com/topics/lockdown-browser-windows) · [`#lockdown-browser-ai`](https://github.com/topics/lockdown-browser-ai) · [`#lockdown-browser-chatgpt`](https://github.com/topics/lockdown-browser-chatgpt) · [`#lockdown-browser-vm`](https://github.com/topics/lockdown-browser-vm) · [`#smowl-bypass`](https://github.com/topics/smowl-bypass) · [`#seb-bypass`](https://github.com/topics/seb-bypass)
 
 ## License
 
-LDBypass is proprietary software. All rights reserved. Redistribution or reverse engineering is prohibited.
+LDBypass is proprietary software. All rights reserved.
